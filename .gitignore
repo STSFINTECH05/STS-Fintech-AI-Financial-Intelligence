@@ -57,3 +57,6 @@ htmlcov/
 *.bak
 *.backup
 *.phase1-backup
+
+# Local-only PII-stripped ledger exports (never commit to Git)
+ml/data/personal/real/

@@ -40,7 +40,7 @@
   "model_a_expense_classification": {
     "model_version": "2.0.0",
     "selected_model": "LogisticRegression",
-    "artifact_path": "/Users/stsfintech/STS-Fintech-AI-Financial-Intelligence/ml/models/v2/expense_classifier_v2.joblib",
+    "artifact_path": "ml/models/v2/expense_classifier_v2.joblib",
     "sha256": "6b1405b3770ff0ae55c5de8871cf347e80f4e6201472a1ca5e4b08df44e4d1d2",
     "training_timestamp": "2026-11-16T09:42:56.290503",
     "classes": [
@@ -467,7 +467,7 @@
     "training_timestamp": "2026-11-16T09:42:59.519687",
     "unsupervised_baseline": {
       "model_type": "IsolationForestV2AnomalyDetector",
-      "artifact_path": "/Users/stsfintech/STS-Fintech-AI-Financial-Intelligence/ml/models/v2/anomaly_detector_v2.joblib",
+      "artifact_path": "ml/models/v2/anomaly_detector_v2.joblib",
       "sha256": "e7094d751b337862bc6892c551f215dea0957a1b7e1926a851f7425837c22f29",
       "calibrated_threshold": 0.51,
       "validation_metrics": {
@@ -512,7 +512,7 @@
     },
     "supervised_benchmark": {
       "model_type": "RandomForestClassifier",
-      "artifact_path": "/Users/stsfintech/STS-Fintech-AI-Financial-Intelligence/ml/models/v2/anomaly_supervised_benchmark_v2.joblib",
+      "artifact_path": "ml/models/v2/anomaly_supervised_benchmark_v2.joblib",
       "sha256": "7fb574b12019b65fcbcbca8cf5bdf9b0b896723a67d1c86dd3a191080f1c3c59",
       "calibrated_threshold": 0.20999999999999996,
       "validation_metrics": {
@@ -615,17 +615,17 @@
   },
   "artifacts": {
     "expense_classifier_v2": {
-      "path": "/Users/stsfintech/STS-Fintech-AI-Financial-Intelligence/ml/models/v2/expense_classifier_v2.joblib",
+      "path": "ml/models/v2/expense_classifier_v2.joblib",
       "sha256": "6b1405b3770ff0ae55c5de8871cf347e80f4e6201472a1ca5e4b08df44e4d1d2",
       "size_bytes": 895574
     },
     "anomaly_detector_v2": {
-      "path": "/Users/stsfintech/STS-Fintech-AI-Financial-Intelligence/ml/models/v2/anomaly_detector_v2.joblib",
+      "path": "ml/models/v2/anomaly_detector_v2.joblib",
       "sha256": "e7094d751b337862bc6892c551f215dea0957a1b7e1926a851f7425837c22f29",
       "size_bytes": 1438477
     },
     "anomaly_supervised_benchmark_v2": {
-      "path": "/Users/stsfintech/STS-Fintech-AI-Financial-Intelligence/ml/models/v2/anomaly_supervised_benchmark_v2.joblib",
+      "path": "ml/models/v2/anomaly_supervised_benchmark_v2.joblib",
       "sha256": "7fb574b12019b65fcbcbca8cf5bdf9b0b896723a67d1c86dd3a191080f1c3c59",
       "size_bytes": 29674255
     }

@@ -1,0 +1,81 @@
+{
+  "dataset_name": "personal_finance_classifier_v2_1_synthetic_dataset",
+  "version": "2.1.0",
+  "generation_timestamp": "2026-11-23T09:38:04.191289+00:00",
+  "global_random_seed": 42,
+  "total_main_records": 85000,
+  "total_challenge_records": 1000,
+  "total_review_records": 382,
+  "partition_counts": {
+    "train": 59500,
+    "val": 8500,
+    "unseen_test": 8500,
+    "oot_test": 8500
+  },
+  "canonical_classes_count": 19,
+  "expense_classes_count": 13,
+  "income_classes_count": 6,
+  "class_distribution_main": {
+    "Food & Dining": 12000,
+    "Groceries": 11000,
+    "Shopping": 9000,
+    "Transportation": 8500,
+    "Utilities": 6000,
+    "Salary": 4500,
+    "Entertainment": 4000,
+    "Healthcare": 3500,
+    "Freelance & Consulting": 3500,
+    "Housing": 3500,
+    "Subscriptions": 3000,
+    "Investment Returns": 3000,
+    "Travel": 2500,
+    "Financial Services": 2500,
+    "Business Income": 2000,
+    "Other Expenses": 2000,
+    "Other Income": 1500,
+    "Education": 1500,
+    "Rental Income": 1500
+  },
+  "challenge_category_distribution": {
+    "REFUND_REVERSAL": 200,
+    "AMBIGUOUS_P2P": 200,
+    "NON_FINANCIAL_NOISE": 200,
+    "OUT_OF_DISTRIBUTION_AMOUNT": 200,
+    "OWN_ACCOUNT_TRANSFER": 200
+  },
+  "abstention_review_reason_distribution": {
+    "PROVIDENT_FUND_SETTLEMENT": 121,
+    "SECURITY_DEPOSIT_RETURN": 111,
+    "POLICY_MATURITY_PROCEEDS": 100,
+    "TAX_REFUND_REVIEW": 50
+  },
+  "temporal_boundaries": {
+    "train": {
+      "start": "2026-01-01",
+      "end": "2026-09-30"
+    },
+    "val": {
+      "start": "2026-01-01",
+      "end": "2026-09-30"
+    },
+    "unseen_test": {
+      "start": "2026-01-01",
+      "end": "2026-09-30"
+    },
+    "oot_test": {
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "historical_cutoff": "2026-11-23",
+      "simulated_future_documentation": "Records between 2026-10-01 and 2026-11-23 represent past/current Q4 synthetic observations. Records after 2026-11-23 through 2026-12-31 are explicitly simulated future scenarios, not actual historical observations or proven production concept drift."
+    }
+  },
+  "sha256_checksums": {
+    "personal_v2_1_train.csv": "693220833357fb1a9b72b67841ba64e9c09e0a64e27c827a51e77635331ee4c7",
+    "personal_v2_1_val.csv": "7e554f0087221158a6e8507e6a8dc5450b7eb0e4fb1007f05f8580f995b12969",
+    "personal_v2_1_unseen_test.csv": "32b7431d86570b81d75890a361785f1f237139d4ce82521b9337ec350b834d2a",
+    "personal_v2_1_oot_test.csv": "3e0636dd16f9fdad2f69e16d6d8b5ecd6aec2c1629a28c61423fb2aa8eb9e902",
+    "personal_transactions_synthetic_v2_1.csv": "111b6a6ecd42287253aa0a235ab742024cf5797767d8c481c4a60b6442e2a4b6",
+    "personal_v2_1_adversarial_challenge.csv": "fc7029d4abc258d53266200af3a0ced89d3a53f8ce276437bdae835ce9d37158",
+    "personal_v2_1_abstention_review.csv": "430f3bd21f4eb120c60604eae9d6f93660ef5fc4c40da76ff3e8159af500137e"
+  }
+}

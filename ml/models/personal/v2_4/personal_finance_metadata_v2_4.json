@@ -1,0 +1,131 @@
+{
+  "model_name": "Personal Finance Classifier Candidate V2.4",
+  "model_version": "2.4-candidate",
+  "bundle_file": "personal_finance_bundle_v2_4_candidate.joblib",
+  "bundle_sha256": "6040dec40103461a86fe7f452c8b3f15c6aeb641f6dd07260307abf7634f9f3b",
+  "bundle_size_bytes": 22155879,
+  "created_at_utc": "2026-12-01T06:24:54Z",
+  "governance_classification": "EXPERIMENTAL_CANDIDATE_V2_4",
+  "is_production_approved": false,
+  "real_data_stats": {
+    "real_rows_loaded": 20,
+    "real_train_rows": 14,
+    "real_val_rows": 6
+  },
+  "stage1_guardrail": {
+    "model_type": "LogisticRegression(binary, balanced)",
+    "noise_threshold": 0.6399999999999999,
+    "val_metrics": {
+      "accuracy": 1.0,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1": 1.0
+    }
+  },
+  "stage2_classifier": {
+    "model_type": "LogisticRegression(multiclass, balanced, sharp_sparse_plus_roots)",
+    "num_classes": 19,
+    "classes": [
+      "Business Income",
+      "Education",
+      "Entertainment",
+      "Financial Services",
+      "Food & Dining",
+      "Freelance & Consulting",
+      "Groceries",
+      "Healthcare",
+      "Housing",
+      "Investment Returns",
+      "Other Expenses",
+      "Other Income",
+      "Rental Income",
+      "Salary",
+      "Shopping",
+      "Subscriptions",
+      "Transportation",
+      "Travel",
+      "Utilities"
+    ],
+    "svd_routing_components": 96,
+    "dual_regime_parameters": {
+      "delta_centroid_threshold": 0.35,
+      "temperature_known": 1.05,
+      "temperature_oov": 1.45,
+      "tau_known": 0.75,
+      "margin_known": 0.08,
+      "tau_oov": 0.7,
+      "margin_oov": 0.1,
+      "min_oov_signal": 0.25
+    },
+    "dev_val_metrics": {
+      "raw_accuracy": 0.7265640615630622,
+      "raw_ece": 0.04790949996919405,
+      "calibrated_ece": 0.049953241693567754,
+      "selective_accuracy": 0.9250600480384308,
+      "coverage": 0.6241255246851889
+    }
+  },
+  "production_gate_status": "FAILED_ACCEPTANCE_CRITERIA_SEE_REPORT",
+  "evaluation_metrics": {
+    "G1": {
+      "name": "Single-Sample P99 CPU Latency",
+      "result": "6.429 ms",
+      "passed": true
+    },
+    "G2": {
+      "name": "Expected Calibration Error (ECE)",
+      "result": "0.0865",
+      "passed": false
+    },
+    "G3": {
+      "name": "Out-of-Time Selective Accuracy",
+      "result": "91.11%",
+      "passed": false
+    },
+    "G4": {
+      "name": "Out-of-Time Accepted Coverage",
+      "result": "84.58%",
+      "passed": true
+    },
+    "G5": {
+      "name": "Unseen Merchant Top-1 Accuracy",
+      "result": "69.35%",
+      "passed": false
+    },
+    "G6": {
+      "name": "Unseen Merchant Selective Accuracy",
+      "result": "84.96%",
+      "passed": false
+    },
+    "G7": {
+      "name": "Unseen Merchant Accepted Coverage",
+      "result": "63.65%",
+      "passed": true
+    },
+    "G8": {
+      "name": "Unseen Merchant Macro-F1 Score",
+      "result": "0.8008",
+      "passed": true
+    },
+    "G9": {
+      "name": "Adversarial Challenge False Positive Rate",
+      "result": "0.73%",
+      "passed": true
+    },
+    "G10": {
+      "name": "Manual Accounting Review Abstention Rate",
+      "result": "100.00%",
+      "passed": true
+    },
+    "G11": {
+      "name": "Enterprise V2 Models Regression Check",
+      "result": "100% Pass",
+      "passed": true
+    },
+    "G12": {
+      "name": "Personal V1 Candidate Regression Check",
+      "result": "100% Pass",
+      "passed": true
+    }
+  }
+}

@@ -42,6 +42,34 @@ def compute_file_sha256(filepath: str) -> str:
     return h.hexdigest()
 
 
+def to_repo_relative_path(path: str) -> str:
+    """
+    Converts an artifact filesystem path to a repository-relative path using BASE_DIR.
+    Validates that the resolved artifact is inside BASE_DIR.
+    """
+    abs_base = os.path.abspath(BASE_DIR)
+    abs_path = os.path.abspath(path if os.path.isabs(path) else os.path.join(BASE_DIR, path))
+    rel_path = os.path.relpath(abs_path, abs_base)
+    if rel_path.startswith("..") or os.path.isabs(rel_path):
+        raise ValueError(f"Artifact path '{path}' is outside repository root '{abs_base}'")
+    return rel_path
+
+
+def normalize_artifact_paths(obj):
+    """
+    Recursively normalizes nested 'artifact_path' fields to repository-relative paths.
+    """
+    if isinstance(obj, dict):
+        return {
+            k: to_repo_relative_path(v) if k == "artifact_path" and isinstance(v, str)
+            else normalize_artifact_paths(v)
+            for k, v in obj.items()
+        }
+    elif isinstance(obj, list):
+        return [normalize_artifact_paths(item) for item in obj]
+    return obj
+
+
 def run_evaluation_step_7_3b_1():
     print("=" * 80)
     print("STS FINTECH - MILESTONE 2: STEP 7.3B-1 EVALUATION & ARTIFACT METADATA")
@@ -82,7 +110,7 @@ def run_evaluation_step_7_3b_1():
         h = compute_file_sha256(path)
         size_bytes = os.path.getsize(path)
         artifact_checksums[name] = {
-            "path": path,
+            "path": to_repo_relative_path(path),
             "sha256": h,
             "size_bytes": size_bytes
         }
@@ -101,8 +129,8 @@ def run_evaluation_step_7_3b_1():
             "row_counts": generator_meta.get("row_counts"),
             "checksums": generator_meta.get("checksums")
         },
-        "model_a_expense_classification": clf_metrics,
-        "model_b_anomaly_detection": anom_metrics,
+        "model_a_expense_classification": normalize_artifact_paths(clf_metrics),
+        "model_b_anomaly_detection": normalize_artifact_paths(anom_metrics),
         "artifacts": artifact_checksums,
         "safeguards_verified": {
             "target_leakage_eliminated": True,

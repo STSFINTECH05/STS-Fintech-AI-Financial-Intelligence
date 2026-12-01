@@ -1,0 +1,71 @@
+{
+  "dataset_name": "personal_finance_classifier_v2_synthetic_dataset",
+  "version": "2.0.0",
+  "generation_timestamp": "2026-11-23T07:36:23.746242+00:00",
+  "global_random_seed": 42,
+  "total_main_records": 85000,
+  "total_challenge_records": 1000,
+  "partition_counts": {
+    "train": 59500,
+    "val": 8500,
+    "unseen_test": 8500,
+    "oot_test": 8500
+  },
+  "canonical_classes_count": 19,
+  "expense_classes_count": 13,
+  "income_classes_count": 6,
+  "class_distribution_main": {
+    "Food & Dining": 12000,
+    "Groceries": 11000,
+    "Shopping": 9000,
+    "Transportation": 8500,
+    "Utilities": 6000,
+    "Salary": 4500,
+    "Entertainment": 4000,
+    "Housing": 3500,
+    "Healthcare": 3500,
+    "Freelance & Consulting": 3500,
+    "Investment Returns": 3000,
+    "Subscriptions": 3000,
+    "Travel": 2500,
+    "Financial Services": 2500,
+    "Business Income": 2000,
+    "Other Expenses": 2000,
+    "Rental Income": 1500,
+    "Education": 1500,
+    "Other Income": 1500
+  },
+  "challenge_category_distribution": {
+    "AMBIGUOUS_P2P": 200,
+    "REFUND_REVERSAL": 200,
+    "OUT_OF_DISTRIBUTION_AMOUNT": 200,
+    "OWN_ACCOUNT_TRANSFER": 200,
+    "NON_FINANCIAL_NOISE": 200
+  },
+  "temporal_boundaries": {
+    "train": {
+      "start": "2026-01-01",
+      "end": "2026-09-30"
+    },
+    "val": {
+      "start": "2026-01-01",
+      "end": "2026-09-30"
+    },
+    "unseen_test": {
+      "start": "2026-01-01",
+      "end": "2026-09-30"
+    },
+    "oot_test": {
+      "start": "2026-10-01",
+      "end": "2026-12-31"
+    }
+  },
+  "sha256_checksums": {
+    "personal_v2_train.csv": "56e9db23f8e193b3b12bff3f227692a65641101774f94d0f34b86784a5bb77e0",
+    "personal_v2_val.csv": "96326919fd198a29cc6a810f5ccb4f4ba431b333f5e244c2a693a897d0d554b5",
+    "personal_v2_unseen_test.csv": "692d7f69637459a15376a8f0e0104d9df70a2f929b49fe10f49003aeb4df082d",
+    "personal_v2_oot_test.csv": "0d8bcc456f0133615ce87e73a5dd6e3d66cf1cf1455a959b96d2ccb73021fe30",
+    "personal_transactions_synthetic_v2.csv": "4704c568f7870aac13be467282a3291c74c95afb8642c049aa8d74755f90b057",
+    "personal_v2_adversarial_challenge.csv": "51b277e1527ad12723ef29ff70fa4f026ecc5a6d009a10acf58e4585692b4641"
+  }
+}

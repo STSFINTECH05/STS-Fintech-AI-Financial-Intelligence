@@ -1,0 +1,96 @@
+{
+  "dataset_name": "personal_finance_classifier_v2_2_synthetic_dataset",
+  "version": "2.2.0",
+  "generation_timestamp": "2026-11-23T17:20:52.034132+00:00",
+  "global_random_seed": 42,
+  "total_main_records": 100000,
+  "total_guard_train_records": 30000,
+  "total_guard_val_records": 6000,
+  "total_challenge_records": 1500,
+  "total_review_records": 500,
+  "merchant_catalog_family_count": 456,
+  "merchant_families_per_class": 24,
+  "canonical_classes_count": 19,
+  "expense_classes_count": 13,
+  "income_classes_count": 6,
+  "partition_counts": {
+    "dev_train": 65000,
+    "dev_val": 10000,
+    "blind_unseen_merchant_test": 10000,
+    "blind_oot_test": 15000
+  },
+  "class_distribution_main": {
+    "Food & Dining": 14000,
+    "Groceries": 13000,
+    "Transportation": 10000,
+    "Shopping": 10000,
+    "Utilities": 7000,
+    "Salary": 5500,
+    "Entertainment": 5000,
+    "Freelance & Consulting": 4500,
+    "Housing": 4000,
+    "Healthcare": 4000,
+    "Investment Returns": 3500,
+    "Subscriptions": 3500,
+    "Travel": 3000,
+    "Financial Services": 3000,
+    "Business Income": 2500,
+    "Other Expenses": 2000,
+    "Rental Income": 2000,
+    "Other Income": 2000,
+    "Education": 1500
+  },
+  "guard_train_distribution": {
+    "VALID_CLASSIFIABLE_TRANSACTION": 20000,
+    "NON_COMMERCIAL_OR_REVIEW_REQUIRED": 10000
+  },
+  "guard_val_distribution": {
+    "VALID_CLASSIFIABLE_TRANSACTION": 4000,
+    "NON_COMMERCIAL_OR_REVIEW_REQUIRED": 2000
+  },
+  "challenge_category_distribution": {
+    "AMBIGUOUS_P2P": 300,
+    "OWN_ACCOUNT_TRANSFER": 300,
+    "NON_FINANCIAL_NOISE": 300,
+    "REFUND_REVERSAL": 300,
+    "OUT_OF_DISTRIBUTION_AMOUNT": 300
+  },
+  "accounting_review_reason_distribution": {
+    "INSURANCE_SURRENDER_VALUE": 100,
+    "POLICY_MATURITY_PROCEEDS": 100,
+    "TAX_REFUND_REVIEW": 100,
+    "PROVIDENT_FUND_SETTLEMENT": 100,
+    "SECURITY_DEPOSIT_RETURN": 100
+  },
+  "temporal_boundaries": {
+    "dev_train": {
+      "start": "2026-01-01",
+      "end": "2026-09-30"
+    },
+    "dev_val": {
+      "start": "2026-01-01",
+      "end": "2026-09-30"
+    },
+    "blind_unseen_test": {
+      "start": "2026-01-01",
+      "end": "2026-09-30"
+    },
+    "blind_oot_test": {
+      "start": "2026-10-01",
+      "end": "2026-12-31",
+      "historical_cutoff": "2026-11-23",
+      "simulated_future_documentation": "Records after 2026-11-23 represent forward synthetic projections for temporal concept drift testing."
+    }
+  },
+  "sha256_checksums": {
+    "personal_v2_2_dev_train.csv": "622612864a89af04ae5db926fc87ebcd88014988f263812d9684fbfb26373459",
+    "personal_v2_2_dev_val.csv": "f08a7088c7dbd6097e1acfb97a238e8bb7b8a5be387e04961fc6e7a753f94195",
+    "personal_v2_2_guard_train.csv": "dc1a40ef6c0004cf8c15fdb71ba32bb988b01e6fcc8e735a1f93e170fe12f702",
+    "personal_v2_2_guard_val.csv": "90432c7ee014f533fc2572f45012c4288bf8b10a9708eb16764af61d0073af35",
+    "personal_transactions_synthetic_v2_2_full.csv": "ec0abe1af24132e46dee01c6ec94a92e0d0336882a62933ed0e5985c405f06cf",
+    "blind/personal_v2_2_unseen_merchant_test_blind.csv": "89998a8b752bd2f08ce04d852f38968c07a173e1d0f549cfc756f0b78caa2e67",
+    "blind/personal_v2_2_oot_test_blind.csv": "6ad21e4a1a6f5611a2164eaaf86910768182de922bcfc9b117385d20646fc8c9",
+    "blind/personal_v2_2_adversarial_challenge_blind.csv": "b0470f18c7013acf6ac6d098b077471f4111664c5ae6e7e168c5da28027e7366",
+    "blind/personal_v2_2_accounting_review_blind.csv": "04eaa85aa891a900e2c4019f8ee3398716f49874ff3321e50546b8401c8fb5bf"
+  }
+}
